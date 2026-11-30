@@ -29,8 +29,8 @@ fi
     --skip-socks \
     --markdown-report
 
-report_path=verified/proxy_report.md
-git add -- "verified/"
+report_path=verified
+git add -- "${report_path}/*"
 if git diff --cached --quiet -- "$report_path"; then
     printf '%s\n' 'Отчёт совпадает с последним коммитом.'
 else
