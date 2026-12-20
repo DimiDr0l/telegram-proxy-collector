@@ -1,78 +1,95 @@
 # Проверенные прокси Telegram
 
-Проверено 2026-12-20 17:00:48 UTC
+Проверено 2026-12-20 19:01:34 UTC
+
+## ОАЭ (AE)
+
+| Подключиться | Протокол | Ответ Telegram, мс |
+| --- | --- | ---: |
+| [shared3.ddproxy.xyz:443](https://t.me/proxy?server=shared3.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275) | MTProto | 244 |
+
+## Чехия (CZ)
+
+| Подключиться | Протокол | Ответ Telegram, мс |
+| --- | --- | ---: |
+| [193.23.213.204:443](https://t.me/proxy?server=193.23.213.204&port=443&secret=ee5627ca56f4dc1d59ad77547c335bf4bc786170692e6f7a6f6e2e7275) | MTProto | 1068 |
 
 ## ФРГ (DE)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [shared2.ddproxy.xyz:443](https://t.me/proxy?server=shared2.ddproxy.xyz&port=443&secret=eedddddddddddddddddddddddddddddddd6d2e6265626f6f2e7275) | MTProto | 147 |
+| [edge.turboass.live:443](https://t.me/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665) | MTProto | 180 |
 
-## Финляндия (FI)
+## Британия (GB)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [reborn.rebirthconnect.com:443](https://t.me/proxy?server=reborn.rebirthconnect.com&port=443&secret=eeabb5c5430f2510e43863f9b6284f97b37265626f726e2e72656269727468636f6e6e6563742e636f6d) | MTProto | 209 |
+| [exp.proxy.digitalresistance.dog:443](https://t.me/proxy?server=exp.proxy.digitalresistance.dog&port=443&secret=eed41d8cd98f00b204e9800998ecf8322e7777772e676f6f676c652e636f6d) | MTProto | 193 |
+
+## Ирландия (IE)
+
+| Подключиться | Протокол | Ответ Telegram, мс |
+| --- | --- | ---: |
+| [cdn.donttouchmeon.com:2053](https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d) | MTProto | 160 |
 
 ## Япония (JP)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [max.kimt.click:443](https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b) | MTProto | 246 |
-| [media.mkim.click:443](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) | MTProto | 466 |
+| [ykima.davay.click:443](https://t.me/proxy?server=ykima.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b) | MTProto | 207 |
+| [as.mkim.click:443](https://t.me/proxy?server=as.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) | MTProto | 215 |
+| [kima.rabotaet.online:443](https://t.me/proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65) | MTProto | 244 |
+| [media.mkim.click:443](https://t.me/proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b) | MTProto | 255 |
 
 ## Люксембург (LU)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [b-telega.shop:443](https://t.me/proxy?server=b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de622d74656c6567612e73686f70) | MTProto | 203 |
+| [valenki.kemerovo.online:443](https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65) | MTProto | 450 |
+| [parts.kemerovo.online:443](https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c) | MTProto | 518 |
+| [awd.subaru-volga.com:443](https://t.me/proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c) | MTProto | 519 |
 
 ## Нидерланды (NL)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [cdn.donttouchmeon.com:2053](https://t.me/proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d) | MTProto | 144 |
+| [www.zone51.website:443](https://t.me/proxy?server=www.zone51.website&port=443&secret=ee3c3e7fd2980e2b3c5d8ffaf8bf4caffa7777772e7a6f6e6535312e77656273697465) | MTProto | 1094 |
 
 ## Польша (PL)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [80.47.31.57:443](https://t.me/proxy?server=80.47.31.57&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) | MTProto | 268 |
-| [80.47.31.106:443](https://t.me/proxy?server=80.47.31.106&port=443&secret=ee69e899d89ec68e220ca177557322b27f63686565736563726166742e6f6e6c696e65) | MTProto | 378 |
-| [redflag.cc.tspu.top:443](https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) | MTProto | 889 |
-| [hex.telehelp.top:443](https://t.me/proxy?server=hex.telehelp.top&port=443&secret=eeac244c6bafa9d8cc1385ff1b816adb7964726976652e676f6f676c652e636f6d) | MTProto | 1555 |
-| [191.44.90.214:443](https://t.me/proxy?server=191.44.90.214&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275) | MTProto | 1566 |
-
-## Португалия (PT)
-
-| Подключиться | Протокол | Ответ Telegram, мс |
-| --- | --- | ---: |
-| [t3.myrka.digital:444](https://t.me/proxy?server=t3.myrka.digital&port=444&secret=ee8888777766665555444433332222111174332e6d79726b612e6469676974616c) | MTProto | 573 |
+| [redflag.cc.tspu.top:443](https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363) | MTProto | 369 |
+| [redflag.yazaebalsyadelatproxy.co.uk:443](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343) | MTProto | 611 |
+| [amb.telehelp.top:443](https://t.me/proxy?server=amb.telehelp.top&port=443&secret=ee5447efddb6d2d618e850c2f2eef65b5964726976652e676f6f676c652e636f6d) | MTProto | 623 |
 
 ## Россия (RU)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [cdncoast.com:443](https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275) | MTProto | 305 |
-| [ultraproxy.shop:443](https://t.me/proxy?server=ultraproxy.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) | MTProto | 1236 |
-| [matrixxx.top:853](https://t.me/proxy?server=matrixxx.top&port=853&secret=eee4508d288bf81791177a2f5e73ac06cf6d617472697878782e746f70) | MTProto | 1578 |
-
-## Сингапур (SG)
-
-| Подключиться | Протокол | Ответ Telegram, мс |
-| --- | --- | ---: |
-| [52.220.200.88:9530](https://t.me/proxy?server=52.220.200.88&port=9530&secret=ee990dc68eee0ecb0f4771cf1425fba665617a7572652e6d6963726f736f66742e636f6d) | MTProto | 773 |
+| [freeconnect.lol:443](https://t.me/proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275) | MTProto | 118 |
+| [194.67.65.203:443](https://t.me/proxy?server=194.67.65.203&port=443&secret=ee0c928886ffbc1501abee382d6e9306fc74672e6465767374616b652e7370616365) | MTProto | 172 |
+| [cdnpulse.org:443](https://t.me/proxy?server=cdnpulse.org&port=443&secret=ee7e185e117250b203d3b1524c9199e5b0686f66662e7275) | MTProto | 397 |
+| [cdncoast.com:443](https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275) | MTProto | 584 |
+| [matrixxx.top:853](https://t.me/proxy?server=matrixxx.top&port=853&secret=eee4508d288bf81791177a2f5e73ac06cf6d617472697878782e746f70) | MTProto | 1512 |
 
 ## США (US)
 
 | Подключиться | Протокол | Ответ Telegram, мс |
 | --- | --- | ---: |
-| [144.31.214.17:12443](https://t.me/proxy?server=144.31.214.17&port=12443&secret=ee58aba87ec920b3890dd18ebf4ec5bf4c6672312e616e6b6f76706e2e6f6e6c696e65) | MTProto | 149 |
-| [pinemeadow.paperteapot.com:443](https://t.me/proxy?server=pinemeadow.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a170696e656d6561646f772e7061706572746561706f742e636f6d) | MTProto | 1326 |
-| [marble.sorrelbay.xyz:443](https://t.me/proxy?server=marble.sorrelbay.xyz&port=443&secret=ee9c38052c4750fa1cf98a9391caf3eb24706574726f766963682e7275) | MTProto | 1366 |
-| [sudega30.ashwren.xyz:443](https://t.me/proxy?server=sudega30.ashwren.xyz&port=443&secret=eee1d528d13649f8288c1ea7898787b48662726f777365722e79616e6465782e7275) | MTProto | 1413 |
-| [quietlinen.top:443](https://t.me/proxy?server=quietlinen.top&port=443&secret=dd92d27acb475a3d8ac5cb58cdcae32092) | MTProto | 1577 |
-| [delomi54.kelpmoor.xyz:443](https://t.me/proxy?server=delomi54.kelpmoor.xyz&port=443&secret=eee788e53ce009b9fbd93be151fb3c9667617669746f2e7275) | MTProto | 1577 |
-| [neka18.ashwren.xyz:443](https://t.me/proxy?server=neka18.ashwren.xyz&port=443&secret=ee0a3c55c05f348a0fc2c17b373f9a9157786170692e6f7a6f6e2e7275) | MTProto | 1618 |
-| [sage.velvetwindow.cc:443](https://t.me/proxy?server=sage.velvetwindow.cc&port=443&secret=eed09fb30e9ba945e3eb272875413c8c94736167652e76656c76657477696e646f772e6363) | MTProto | 1787 |
-| [maple.ashwren.xyz:443](https://t.me/proxy?server=maple.ashwren.xyz&port=443&secret=eefd7fd1e8f728bad75c6c2cbf71854a526f7a6f6e2e7275) | MTProto | 1793 |
+| [gakany71.ashwren.xyz:443](https://t.me/proxy?server=gakany71.ashwren.xyz&port=443&secret=eef17c22a56cac8bd46d12b91f8f9e102f786170692e6f7a6f6e2e7275) | MTProto | 625 |
+| [linen.ashwren.xyz:443](https://t.me/proxy?server=linen.ashwren.xyz&port=443&secret=ee6fcf868535df2309ee2f6ea5a6563ef96f7a6f6e2e7275) | MTProto | 764 |
+| [redflag.yazaebalsyadelatproxy.top:443](https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.top&port=443&secret=eecd7b5204a28b47f7cc34c67357433608726564666c61672e79617a616562616c73796164656c617470726f78792e746f70) | MTProto | 852 |
+| [bamboohollow.heronglade.space:443](https://t.me/proxy?server=bamboohollow.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275) | MTProto | 943 |
+| [flintlark.heronglade.space:443](https://t.me/proxy?server=flintlark.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275) | MTProto | 1031 |
+| [ivypixel.ashwren.xyz:443](https://t.me/proxy?server=ivypixel.ashwren.xyz&port=443&secret=eed0450101fce8281130d2793e5efdcaeb62726f777365722e79616e6465782e7275) | MTProto | 1066 |
+| [cosmos.kelpmoor.xyz:443](https://t.me/proxy?server=cosmos.kelpmoor.xyz&port=443&secret=eef5ee6a178ac47a38df0cf8dbb619d5f4617669746f2e7275) | MTProto | 1084 |
+| [kamipo69.p.lite64.xyz:443](https://t.me/proxy?server=kamipo69.p.lite64.xyz&port=443&secret=ee425883d8e3a1cf13ce05b6881d0c0b416c69746536342e73697465) | MTProto | 1166 |
+| [jasminespark.kelpmoor.xyz:443](https://t.me/proxy?server=jasminespark.kelpmoor.xyz&port=443&secret=eea6765d2e85cb4496f4e0fd16b26b94c4706574726f766963682e7275) | MTProto | 1172 |
+| [kite.heronglade.space:443](https://t.me/proxy?server=kite.heronglade.space&port=443&secret=eef34d88320a4d0b6e8aaf11541681dd7c706574726f766963682e7275) | MTProto | 1246 |
+| [warp.webproxy.lol:443](https://t.me/proxy?server=warp.webproxy.lol&port=443&secret=eecdd352e63c109299dc978b4e94fc4897776172702e77656270726f78792e6c6f6c) | MTProto | 1276 |
+| [oceanaurOra.heronglade.space:443](https://t.me/proxy?server=oceanaurOra.heronglade.space&port=443&secret=ee0877c2baccb77b19fb8dac58c285320f6f6365616e6175726f72612e6865726f6e676c6164652e7370616365) | MTProto | 1780 |
+| [rabotaetwork.lol:443](https://t.me/proxy?server=rabotaetwork.lol&port=443&secret=ee47de80df1bc0d9445e351affb498dc6a7261626f74616574776f726b2e6c6f6c) | MTProto | 1783 |
+| [dema91.larchmere.xyz:443](https://t.me/proxy?server=dema91.larchmere.xyz&port=443&secret=ee58851f6640315bea58279e83ed6ca84c786170692e6f7a6f6e2e7275) | MTProto | 1807 |
+| [ivoryazure.heronglade.space:443](https://t.me/proxy?server=ivoryazure.heronglade.space&port=443&secret=eecb583feec28443b065f8a1f3df502eea786170692e6f7a6f6e2e7275) | MTProto | 1960 |
+| [solarprism.heronglade.space:443](https://t.me/proxy?server=solarprism.heronglade.space&port=443&secret=eeb682303bbbaf9f694c76300ce2b0f0b9786170692e6f7a6f6e2e7275) | MTProto | 1988 |
